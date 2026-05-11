@@ -1,0 +1,91 @@
+[core]  
+       	autocrlf = input
+        pager = less -r
+      	preloadindex = true
+      	whitespace = trailing-space,space-before-tab,tabwidth=4
+
+[color] 
+        ui = auto
+        interactive = auto
+        diff = auto
+        status = auto
+        branch = auto
+
+[color "branch"]
+        current = green bold
+        local = green
+        remote = red bold
+
+[color "diff"]
+        meta = yellow bold
+        frag = magenta bold
+        old = red bold
+        new = green bold
+
+[color "status"]
+        added = green bold
+        changed = yellow bold
+        untracked = red
+
+[color "sh"]
+        branch = yellow
+
+[push]  
+        default = current
+
+[user]  
+        name = M. Hamzah Khan
+        email = hamzah@hamzahkhan.com
+      	signingkey = 676B771A
+
+[apply] 
+        whitespace = fix
+
+[diff]  
+        color = auto
+        rename = copy
+      	tool = meld
+
+[filter "trimWhitespace"]
+      	clean = git-stripspace
+
+[pager] 
+        color = true
+
+[commit]
+        gpgsign = false
+
+[init]
+        templatedir = ~/.git_template
+	      defaultBranch = master
+
+[branch]
+        autosetuprebase = always
+
+[branch "master"]
+        rebase = true
+
+[status]
+        color = auto
+
+[pull]
+        rebase = true
+
+[rebase]
+        autosquash = true
+        autostash = true
+
+[rerere]
+        enabled = true
+
+[tag]
+        sort = version:refname
+
+[gui]
+        editor = code
+
+[credential]
+      	helper = libsecret
+
+[diff "sopsdiffer"]
+      	textconv = sops -d
